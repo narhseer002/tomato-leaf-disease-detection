@@ -1,0 +1,11 @@
+{
+  "original_commit": "f01d244ce02fb31f7d03e423f4f43079327ad7a7",
+  "source_files_checked": 96,
+  "changed_source_files": [],
+  "removed_batch_files": [
+    "Setup-Windows.bat",
+    "Start-Project.bat",
+    "Stop-Project.bat"
+  ],
+  "note": "Original copied source-file bytes were unchanged. This does not claim a filesystem-wide snapshot of unrelated runtime files."
+}

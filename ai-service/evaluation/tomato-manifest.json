@@ -1,0 +1,533 @@
+{
+  "samples": [
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Bacterial_spot/2cafa053-4dd6-4528-bb4f-53e4afeecefe___GCREC_Bact.Sp%202968.JPG",
+      "sha256": "1822bdc4a2acdd2361a76d2756bed9efffe18fa1408d968425450b45433128ea",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-001",
+      "cache_name": "1822bdc4a2acdd2361a76d2756bed9efffe18fa1408d968425450b45433128ea.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Bacterial_spot/c6b57820-5c54-4ee1-841c-07222804c1b7___GCREC_Bact.Sp%206383.JPG",
+      "sha256": "373a7db2ebc67efd494b9aa637e6fc6f48c959c666b68aa261acb1928200ee8d",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-002",
+      "cache_name": "373a7db2ebc67efd494b9aa637e6fc6f48c959c666b68aa261acb1928200ee8d.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Bacterial_spot/9be85690-9fdb-4ddd-b007-686bc4074786___GCREC_Bact.Sp%205780.JPG",
+      "sha256": "e9c3e47336e7b499f0b6933d2b5898024207f8b8d4160c9ac75582250ac2a011",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-003",
+      "cache_name": "e9c3e47336e7b499f0b6933d2b5898024207f8b8d4160c9ac75582250ac2a011.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Early_blight/4e5f8530-2696-433d-91ec-5f53488b1d18___RS_Erly.B%208299.JPG",
+      "sha256": "95e28944342dd65edd783d5221dfc504721a0918872a441933002fa315e791ac",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-004",
+      "cache_name": "95e28944342dd65edd783d5221dfc504721a0918872a441933002fa315e791ac.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Early_blight/468dba17-366a-422f-b3b6-061261942b0d___RS_Erly.B%207853.JPG",
+      "sha256": "e8426148dde0378a7fe1af7a084e6becefe9822ead75302330760acc79ecaeba",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-005",
+      "cache_name": "e8426148dde0378a7fe1af7a084e6becefe9822ead75302330760acc79ecaeba.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Early_blight/16ce3799-ff03-4724-8c99-48a4243a6ff9___RS_Erly.B%209565.JPG",
+      "sha256": "87db116b2ce27a997baf9212c87545bab8505d05c5b96084392ae19c9bce9d5e",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-006",
+      "cache_name": "87db116b2ce27a997baf9212c87545bab8505d05c5b96084392ae19c9bce9d5e.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Late_blight/0ed7d5f6-9394-4ae7-87db-3de58f469263___GHLB2%20Leaf%208732.JPG",
+      "sha256": "e7b590f8b168b8102acbcaffe591d822e451fbccfea98128036af36dfc2dc6bd",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-007",
+      "cache_name": "e7b590f8b168b8102acbcaffe591d822e451fbccfea98128036af36dfc2dc6bd.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Late_blight/12d62ed2-a145-4400-824d-3e4d5f64418a___RS_Late.B%206586.JPG",
+      "sha256": "3a281fb5120c6d1f4853df1ce1ff7c97452077e941d51ba345bb2f873c29fc6b",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-008",
+      "cache_name": "3a281fb5120c6d1f4853df1ce1ff7c97452077e941d51ba345bb2f873c29fc6b.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Late_blight/c9bcf015-b951-4176-bc2c-d8c067b64c66___RS_Late.B%205489.JPG",
+      "sha256": "9e84e4ea5ad55dc73cd869c26722caec59c58f6fb2d7df27be0c8200b5e15ce7",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-009",
+      "cache_name": "9e84e4ea5ad55dc73cd869c26722caec59c58f6fb2d7df27be0c8200b5e15ce7.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Leaf_Mold/9a067a91-70b3-4801-9a25-bb86f8d0691e___Crnl_L.Mold%208867.JPG",
+      "sha256": "4665b1c4e9866291d9bb9c582cc0c1fd56986661b7917e94414afdfbbd988402",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-010",
+      "cache_name": "4665b1c4e9866291d9bb9c582cc0c1fd56986661b7917e94414afdfbbd988402.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Leaf_Mold/7c9ac47e-ec96-457c-96d7-8aefdace978f___Crnl_L.Mold%206850.JPG",
+      "sha256": "f7158486def86272615570687d80682ce59bcc28f294593b3e090311b2425f71",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-011",
+      "cache_name": "f7158486def86272615570687d80682ce59bcc28f294593b3e090311b2425f71.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Leaf_Mold/29059c14-7b1c-4e06-8c40-2fc73f28ffe6___Crnl_L.Mold%206927.JPG",
+      "sha256": "9634795a35fa24d76e87dc9696756fa021083f1ee96a884912644ace9b42a45a",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-012",
+      "cache_name": "9634795a35fa24d76e87dc9696756fa021083f1ee96a884912644ace9b42a45a.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Septoria_leaf_spot/9aab8016-705b-4333-b05c-cd3e0fb07849___Matt.S_CG%206358.JPG",
+      "sha256": "01a75252167d970bb15c92ca673e0ac3b4fb9afc9398907acf1cc67ee7fddef3",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-013",
+      "cache_name": "01a75252167d970bb15c92ca673e0ac3b4fb9afc9398907acf1cc67ee7fddef3.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Septoria_leaf_spot/49b61637-8623-4e44-a485-d10125ed15ca___JR_Sept.L.S%202520.JPG",
+      "sha256": "2c005d6d622200dd717935cbc3b098ddd7023fbb9f2224c5fb1c627373804395",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-014",
+      "cache_name": "2c005d6d622200dd717935cbc3b098ddd7023fbb9f2224c5fb1c627373804395.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Septoria_leaf_spot/788de778-60e8-42ba-88ad-36440bdd5fa7___Matt.S_CG%206057.JPG",
+      "sha256": "fda4f7953df3b6f06783fd6e6f769fea8c1d615c3c4248905c79a2a274cc75bd",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-015",
+      "cache_name": "fda4f7953df3b6f06783fd6e6f769fea8c1d615c3c4248905c79a2a274cc75bd.jpg"
+    },
+    {
+      "expected_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/44276721-fa2c-44b1-a44c-bbe408bd129e___Com.G_SpM_FL%208496.JPG",
+      "sha256": "4778151324aa32a0113de6f326a246f6ded0d4dafb5fdceb595a8bdd5f8a327a",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-016",
+      "cache_name": "4778151324aa32a0113de6f326a246f6ded0d4dafb5fdceb595a8bdd5f8a327a.jpg"
+    },
+    {
+      "expected_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/84acf9e0-37b0-4008-bf11-0063fec9ff05___Com.G_SpM_FL%208766.JPG",
+      "sha256": "42b79b33e92df98c78042db20d6dada8b611e72ad87005ef07fd1142d25cfd4f",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-017",
+      "cache_name": "42b79b33e92df98c78042db20d6dada8b611e72ad87005ef07fd1142d25cfd4f.jpg"
+    },
+    {
+      "expected_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Spider_mites%20Two-spotted_spider_mite/d7620cd1-1f90-493e-b8a0-6934350410c9___Com.G_SpM_FL%209574.JPG",
+      "sha256": "65f0dc02f2be45e84bea5030694293ce40ee33b8f5c9e6dd0d15aba5a73340fe",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-018",
+      "cache_name": "65f0dc02f2be45e84bea5030694293ce40ee33b8f5c9e6dd0d15aba5a73340fe.jpg"
+    },
+    {
+      "expected_label": "Tomato___Target_Spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Target_Spot/9abdb77e-d5dd-4474-9909-a522106b9790___Com.G_TgS_FL%209968.JPG",
+      "sha256": "05e18c77805a24f486f5be197c60873adcf66dd446dbc9b81bad60be1c53bb62",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-019",
+      "cache_name": "05e18c77805a24f486f5be197c60873adcf66dd446dbc9b81bad60be1c53bb62.jpg"
+    },
+    {
+      "expected_label": "Tomato___Target_Spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Target_Spot/e2998cee-2749-4ab4-8c8b-ddcd836f7f14___Com.G_TgS_FL%200666.JPG",
+      "sha256": "11e68e5b3ff92c737feae9ef0fb1f00e402a001c08be85fd7e4fc2dc64232437",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-020",
+      "cache_name": "11e68e5b3ff92c737feae9ef0fb1f00e402a001c08be85fd7e4fc2dc64232437.jpg"
+    },
+    {
+      "expected_label": "Tomato___Target_Spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Target_Spot/87bd85f0-649b-4f89-8f86-35d15460520f___Com.G_TgS_FL%207933.JPG",
+      "sha256": "5b50ef0868dff1bd73143bd2e0246846c84707b4c66ec3c75adb65cce473eafc",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-021",
+      "cache_name": "5b50ef0868dff1bd73143bd2e0246846c84707b4c66ec3c75adb65cce473eafc.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/c6c63187-828a-4e14-951c-b22141289b36___YLCV_NREC%200165.JPG",
+      "sha256": "1df2b98434e691668a3e03be189b5daf438a0317f3ed00093dee3a10f88afe2f",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-022",
+      "cache_name": "1df2b98434e691668a3e03be189b5daf438a0317f3ed00093dee3a10f88afe2f.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/13364b53-0b4d-43da-8543-6e17de421712___UF.GRC_YLCV_Lab%2001665.JPG",
+      "sha256": "dbd6292924f1993c798d32cc7de526dff9a9bbe0764105dfcb6155125d32d5e5",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-023",
+      "cache_name": "dbd6292924f1993c798d32cc7de526dff9a9bbe0764105dfcb6155125d32d5e5.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/04167585-5400-4bdb-b58b-c5e944a1ecd8___YLCV_NREC%200079.JPG",
+      "sha256": "5f951db9ac9405d5a9e80ff4a47e440e58c34d1a6f3bfe1015b85f40dc967a9f",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-024",
+      "cache_name": "5f951db9ac9405d5a9e80ff4a47e440e58c34d1a6f3bfe1015b85f40dc967a9f.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_mosaic_virus/faaab5c4-517e-4417-b471-fa1d762e35c4___PSU_CG%202173.JPG",
+      "sha256": "45abcb7cb3df73c235ff7de571877f7a77a041c1d9914a3dad016bf3fed80865",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-025",
+      "cache_name": "45abcb7cb3df73c235ff7de571877f7a77a041c1d9914a3dad016bf3fed80865.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_mosaic_virus/2bd56a9c-3dec-41f7-ab7a-403670ea0462___PSU_CG%202346.JPG",
+      "sha256": "79b8263672e4b7537e24294e337ee3a65a83eb3faa550b156a5ec6719f5e19e0",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-026",
+      "cache_name": "79b8263672e4b7537e24294e337ee3a65a83eb3faa550b156a5ec6719f5e19e0.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___Tomato_mosaic_virus/7b505f19-468f-49f1-be42-662529f6787a___PSU_CG%202166.JPG",
+      "sha256": "6fddaa16055e03c6f7b641703a9cf74ff1f4a6099708b338730b4f4df4eee13b",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-027",
+      "cache_name": "6fddaa16055e03c6f7b641703a9cf74ff1f4a6099708b338730b4f4df4eee13b.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___healthy/31e077d4-97f5-4e4c-8b76-e2ccbf52ed2d___RS_HL%200460.JPG",
+      "sha256": "5c62db0bbf2130dab1cb5d94e169eca7533d0be3f6c01c518e73ba1d8cb051ba",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-028",
+      "cache_name": "5c62db0bbf2130dab1cb5d94e169eca7533d0be3f6c01c518e73ba1d8cb051ba.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___healthy/fae1be6a-cac5-481b-96ab-4a4abae39af5___RS_HL%200227.JPG",
+      "sha256": "a809522759116f5c048ff8f6b8b9a7a9c7c2502bbd8ab63bcd91a8b6d8ccaef3",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-029",
+      "cache_name": "a809522759116f5c048ff8f6b8b9a7a9c7c2502bbd8ab63bcd91a8b6d8ccaef3.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Tomato___healthy/190a6af7-d7b1-4265-b05b-c126a7962c93___GH_HL%20Leaf%20408.JPG",
+      "sha256": "2856eee3520df1f6f7a64c7d0a05f0803f2b3d332d932f68d63dc4f37c64ac1a",
+      "domain": "PlantVillage lab",
+      "sample_id": "tomato-check-030",
+      "cache_name": "2856eee3520df1f6f7a64c7d0a05f0803f2b3d332d932f68d63dc4f37c64ac1a.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20bacterial%20spot/Figure-3-7.jpg",
+      "sha256": "ebe90dbada6168b83e0e57b2f3b16af9ea97c3ccef2598f14642fab68cbef708",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-031",
+      "cache_name": "ebe90dbada6168b83e0e57b2f3b16af9ea97c3ccef2598f14642fab68cbef708.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20bacterial%20spot/pp1244-05.jpeg.jpg",
+      "sha256": "3f167fbe44673ba9b0d9f0dbc78c43d4baf94eb25421cea18bdc41c9ee75aad2",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-032",
+      "cache_name": "3f167fbe44673ba9b0d9f0dbc78c43d4baf94eb25421cea18bdc41c9ee75aad2.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20bacterial%20spot/photo-764060.JPG.jpg",
+      "sha256": "6a457c9c748f463f5de97c370e8421044552e1bc0389989fc2cb0b5f2a1be1ce",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-033",
+      "cache_name": "6a457c9c748f463f5de97c370e8421044552e1bc0389989fc2cb0b5f2a1be1ce.jpg"
+    },
+    {
+      "expected_label": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20bacterial%20spot/Leafspotx450xBugwood.jpg",
+      "sha256": "cf3c1bb2ed7979b619f77bd599e89205d6f307f1cecb394b938856272378b579",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-034",
+      "cache_name": "cf3c1bb2ed7979b619f77bd599e89205d6f307f1cecb394b938856272378b579.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Early%20blight%20leaf/Tomato-Early-Blight-e1513806873934.jpg",
+      "sha256": "d57335974304fa7882aecbab9e5383aa4f3ac3fbf2b04ad494d0eff8035f59ab",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-035",
+      "cache_name": "d57335974304fa7882aecbab9e5383aa4f3ac3fbf2b04ad494d0eff8035f59ab.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Early%20blight%20leaf/Early_blight_1.jpg%3F1376579808.jpg",
+      "sha256": "c1f5d68c2bc5aaf510a4bec559182542013b7ca1acc253dd5881a2fd5c1db1d0",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-036",
+      "cache_name": "c1f5d68c2bc5aaf510a4bec559182542013b7ca1acc253dd5881a2fd5c1db1d0.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Early%20blight%20leaf/Tomato-blight-large.jpg",
+      "sha256": "7505693ef3824fdce797b20937e8861f0bf5462273d6a4b9b05c4782f2cd136d",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-037",
+      "cache_name": "7505693ef3824fdce797b20937e8861f0bf5462273d6a4b9b05c4782f2cd136d.jpg"
+    },
+    {
+      "expected_label": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Early%20blight%20leaf/web1_copy_early-blight-6-_0.jpg",
+      "sha256": "8bb6d80747eb3b6987239685bd3aa19f6607c684eeaab2ca571a37f91a6b5763",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-038",
+      "cache_name": "8bb6d80747eb3b6987239685bd3aa19f6607c684eeaab2ca571a37f91a6b5763.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20late%20blight/tomato-late-blight-phytophthora-infestans-necrosis-sporulation-on-a-tomato-leaf-underside-XA233C.jpg",
+      "sha256": "2ad3b5105d22190fbfae4798ab4aec20e3d5d1fd467ebb3e3f51198ffdd3d95b",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-039",
+      "cache_name": "2ad3b5105d22190fbfae4798ab4aec20e3d5d1fd467ebb3e3f51198ffdd3d95b.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20late%20blight/late-blight-phytophthora-infestans-damage-to-tomato-leaves-and-fruit-cmnxnf.jpg",
+      "sha256": "c36fe8b9a70a7d4c9a9409f43e03d5ec948f373957ee4ba6924a6644c73546fc",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-040",
+      "cache_name": "c36fe8b9a70a7d4c9a9409f43e03d5ec948f373957ee4ba6924a6644c73546fc.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20late%20blight/2017-08-27%252B-%252BLate%252BBlight%252Bon%252BGypsy%252B1.jpg",
+      "sha256": "c18a445e03731ac98592c37b62dc25f211275f4a241b2a6236a9b3d8562646f2",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-041",
+      "cache_name": "c18a445e03731ac98592c37b62dc25f211275f4a241b2a6236a9b3d8562646f2.jpg"
+    },
+    {
+      "expected_label": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20late%20blight/7262-drought.jpg",
+      "sha256": "8f4220ab82f3b8267deefc272098efbbfebc0dcbe6f1386fad7b4f698721fe10",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-042",
+      "cache_name": "8f4220ab82f3b8267deefc272098efbbfebc0dcbe6f1386fad7b4f698721fe10.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20mold%20leaf/119B_Tom_Mold.jpg",
+      "sha256": "72dd1fea03f3c3e1b0574c39300ae45e0b58a1076f924fa466499d5854da5ec5",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-043",
+      "cache_name": "72dd1fea03f3c3e1b0574c39300ae45e0b58a1076f924fa466499d5854da5ec5.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20mold%20leaf/gray-leaf-spot-300x225.jpg",
+      "sha256": "485aa250351c68755783b14c6f12a2360d984f9f887f3f09696cb32043360c82",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-044",
+      "cache_name": "485aa250351c68755783b14c6f12a2360d984f9f887f3f09696cb32043360c82.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20mold%20leaf/Tomato%2520greenhouse%2520leaf%2520edema%2520and%2520distortion2F.JPG.jpg",
+      "sha256": "4969b978aae3acb11df99666a0397b3268a81df85c5205822dd70de91558df0f",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-045",
+      "cache_name": "4969b978aae3acb11df99666a0397b3268a81df85c5205822dd70de91558df0f.jpg"
+    },
+    {
+      "expected_label": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20mold%20leaf/23601051_1572608349449262_2029169498_o.jpg",
+      "sha256": "881683b24a9d1ccdf9ebcf4b1a5a2f5815975cc08cfef9ccc974b63981173d51",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-046",
+      "cache_name": "881683b24a9d1ccdf9ebcf4b1a5a2f5815975cc08cfef9ccc974b63981173d51.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Septoria%20leaf%20spot/septoria2_600px.jpg",
+      "sha256": "c272a95b8dba8347ca7e4a69eec79e1f0aee9f1e912199249610b220d6e80e6b",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-047",
+      "cache_name": "c272a95b8dba8347ca7e4a69eec79e1f0aee9f1e912199249610b220d6e80e6b.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Septoria%20leaf%20spot/5008922249_880e15c21f.jpg",
+      "sha256": "58d1e1c5162aa77793d860f9f2cb0ee45e4bf9123ac33980ab87719ca9ba3b4a",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-048",
+      "cache_name": "58d1e1c5162aa77793d860f9f2cb0ee45e4bf9123ac33980ab87719ca9ba3b4a.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Septoria%20leaf%20spot/Tomato%2Bleaf%2Bspot2.jpg",
+      "sha256": "b74478400d645250748d20ab0e829d5bb9a94d90e8d8c342d6be21902cc27e74",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-049",
+      "cache_name": "b74478400d645250748d20ab0e829d5bb9a94d90e8d8c342d6be21902cc27e74.jpg"
+    },
+    {
+      "expected_label": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20Septoria%20leaf%20spot/20809116-standard.jpg",
+      "sha256": "68a214f97d997eb65dc191ff009ef9cfe6dab7b6f569c4beac2cd2be4f8950f8",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-050",
+      "cache_name": "68a214f97d997eb65dc191ff009ef9cfe6dab7b6f569c4beac2cd2be4f8950f8.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20yellow%20virus/tlcv-tomato-leaf-curl-virus-symptoms-on-a-glasshouse-tomato-plant-bmyh62.jpg",
+      "sha256": "90c5fc48c9795258c3b989f9d9c0d29a11280e9d3298552229f67575311222b6",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-051",
+      "cache_name": "90c5fc48c9795258c3b989f9d9c0d29a11280e9d3298552229f67575311222b6.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20yellow%20virus/art_15017325188173_a24a66.jpg",
+      "sha256": "526b9ad2d2185d29e43c923c53dc91aa67ebbf7a71f80033a3393f6089e73d06",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-052",
+      "cache_name": "526b9ad2d2185d29e43c923c53dc91aa67ebbf7a71f80033a3393f6089e73d06.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20yellow%20virus/tylcv.jpg",
+      "sha256": "b1d9a44da350fc13c0031a1a76017c017f4cd8f2242b29e9cd566230fdaf9599",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-053",
+      "cache_name": "b1d9a44da350fc13c0031a1a76017c017f4cd8f2242b29e9cd566230fdaf9599.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20yellow%20virus/leaves-on-tomato-plant-turning-yellow-what-does-it-mean-when-your-plant-leaves-turn-yellow-tomato-leaf-problems-a-guide-to-leaves-tomato-plant-turning-yellow.jpg",
+      "sha256": "d199da4ee70fcc8513d84bde894c739a17876ed15a123934ea5fe3b4e4348e78",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-054",
+      "cache_name": "d199da4ee70fcc8513d84bde894c739a17876ed15a123934ea5fe3b4e4348e78.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20mosaic%20virus/tomato-mosaic-virus.jpg",
+      "sha256": "b2916e4342627b04c40f4d4bb45516b9e31a698b7c9f31985865a99b56d2bf65",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-055",
+      "cache_name": "b2916e4342627b04c40f4d4bb45516b9e31a698b7c9f31985865a99b56d2bf65.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20mosaic%20virus/Tomato%2Bmosaic%2Bvirus.jpg",
+      "sha256": "ecf4813279856da6139d466fca3a00a792df7a0657324fe078e7d58ec5b2c8c6",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-056",
+      "cache_name": "ecf4813279856da6139d466fca3a00a792df7a0657324fe078e7d58ec5b2c8c6.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20mosaic%20virus/tmv-tomato-16.jpg",
+      "sha256": "84bf9933d581cd350fa433fec46cf554d28bd0e7b5971c22db912d93a8a42dfa",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-057",
+      "cache_name": "84bf9933d581cd350fa433fec46cf554d28bd0e7b5971c22db912d93a8a42dfa.jpg"
+    },
+    {
+      "expected_label": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf%20mosaic%20virus/tomato-mosaic-virus-F0BA26.jpg",
+      "sha256": "8376860b7120200152fe6e8733b202ed6c2f585b9561a0222045044883270b6a",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-058",
+      "cache_name": "8376860b7120200152fe6e8733b202ed6c2f585b9561a0222045044883270b6a.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf/tomato-leaf-20728368.jpg",
+      "sha256": "2cbbe5c2398deec190a81edb0f5c3ee63e483586a0ecdf6d39d74e34cd703e4c",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-059",
+      "cache_name": "2cbbe5c2398deec190a81edb0f5c3ee63e483586a0ecdf6d39d74e34cd703e4c.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf/fpls-08-01602-g001.jpg",
+      "sha256": "7de4d88e344f8f72f5b21472721f7c4df25deb57039a83e18ebe45c93a62955b",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-060",
+      "cache_name": "7de4d88e344f8f72f5b21472721f7c4df25deb57039a83e18ebe45c93a62955b.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf/stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-white-background-78796204.jpg",
+      "sha256": "1f4c83af039d3ffa8d0e40c482b09502d280265e5f3d8fad32f681679e2300b7",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-061",
+      "cache_name": "1f4c83af039d3ffa8d0e40c482b09502d280265e5f3d8fad32f681679e2300b7.jpg"
+    },
+    {
+      "expected_label": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato%20leaf/009-e1373768789869.jpg",
+      "sha256": "81c48f1873998fb9ea1f5262bbecf6271dc142c5fe668fa4af7c5df4b5186710",
+      "domain": "PlantDoc field/web",
+      "sample_id": "tomato-check-062",
+      "cache_name": "81c48f1873998fb9ea1f5262bbecf6271dc142c5fe668fa4af7c5df4b5186710.jpg"
+    },
+    {
+      "expected_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Corn_%28maize%29___Cercospora_leaf_spot%20Gray_leaf_spot/7cc0887b-1bbc-49f4-8779-f7ff62aab90e___RS_GLSp%209354.JPG",
+      "sha256": "d2fb43696e5cbdaee150f2e217a8a9c2b3dd3c10921428eeab28ea47ef4d152e",
+      "domain": "Other-crop control",
+      "sample_id": "tomato-check-063",
+      "cache_name": "d2fb43696e5cbdaee150f2e217a8a9c2b3dd3c10921428eeab28ea47ef4d152e.jpg"
+    },
+    {
+      "expected_label": "Apple___Apple_scab",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Apple___Apple_scab/4b7c40cd-b145-4945-b649-3576a1d898dc___FREC_Scab%203343.JPG",
+      "sha256": "cf9e97239659567496404e41e124e9ae669908c5316ee52de2c7a27cfba9cb90",
+      "domain": "Other-crop control",
+      "sample_id": "tomato-check-064",
+      "cache_name": "cf9e97239659567496404e41e124e9ae669908c5316ee52de2c7a27cfba9cb90.jpg"
+    },
+    {
+      "expected_label": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Potato___Early_blight/992a06a6-1aeb-4876-b33e-4267aa1a0c43___RS_Early.B%207618.JPG",
+      "sha256": "ea43eb4dd47fff988c6fc7816b0f70cd7ffb8757b440e2189f5940c33b360876",
+      "domain": "Other-crop control",
+      "sample_id": "tomato-check-065",
+      "cache_name": "ea43eb4dd47fff988c6fc7816b0f70cd7ffb8757b440e2189f5940c33b360876.jpg"
+    },
+    {
+      "expected_label": "Pepper,_bell___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/raw/color/Pepper%2C_bell___Bacterial_spot/b565ed4a-0fd4-4776-a998-363132307e11___NREC_B.Spot%201926.JPG",
+      "sha256": "ccc74fb696f9e4f47b705cdb44601781720950c156d5b49e865ebe81b083914c",
+      "domain": "Other-crop control",
+      "sample_id": "tomato-check-066",
+      "cache_name": "ccc74fb696f9e4f47b705cdb44601781720950c156d5b49e865ebe81b083914c.jpg"
+    }
+  ],
+  "overlap": "PlantVillage and PlantDoc are declared pretrained-model training sources. This is not independent accuracy verification."
+}

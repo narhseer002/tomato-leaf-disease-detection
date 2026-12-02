@@ -1,0 +1,39 @@
+{
+  "model": "neghani/plantvillage-mobilenetv2",
+  "revision": "77e6d262dca53b818f7ad1d67088700754515639",
+  "domains": {
+    "Other-crop control": {
+      "total": 4,
+      "retake": 0,
+      "classified": 4,
+      "correct_top1": 0,
+      "unconfirmed": 4,
+      "accepted_possible_matches": 0,
+      "accepted_correct": 0
+    },
+    "PlantDoc field/web": {
+      "total": 32,
+      "retake": 4,
+      "classified": 28,
+      "correct_top1": 16,
+      "unconfirmed": 21,
+      "accepted_possible_matches": 7,
+      "accepted_correct": 6
+    },
+    "PlantVillage lab": {
+      "total": 30,
+      "retake": 0,
+      "classified": 30,
+      "correct_top1": 29,
+      "unconfirmed": 1,
+      "accepted_possible_matches": 29,
+      "accepted_correct": 28
+    }
+  },
+  "limitations": "Small previously observed source-labeled laboratory and field/web collection. Both sources were used in pretraining. No independent plant-level split or expert relabeling. Basic quality checks are not a leaf detector. Do not claim field accuracy from this check.",
+  "application_thresholds": {
+    "minimum_score": 0.6,
+    "minimum_top_two_margin": 0.1,
+    "global_winner_must_be_tomato": true
+  }
+}
