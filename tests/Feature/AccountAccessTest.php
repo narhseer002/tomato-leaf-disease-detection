@@ -61,11 +61,22 @@ class AccountAccessTest extends TestCase
         $this->get('/logout')->assertMethodNotAllowed();
     }
 
-    public function test_registration_validates_confirmation_and_duplicate_email(): void
+    public function test_registration_validates_password_length_and_duplicate_email(): void
     {
         $user = User::factory()->create();
         $this->post('/register', ['name' => 'Test', 'email' => $user->email, 'password' => 'short', 'password_confirmation' => 'different'])->assertSessionHasErrors(['email', 'password']);
         $this->assertSame(1, User::count());
+    }
+
+    public function test_registration_only_requires_email_and_one_password(): void
+    {
+        $this->get('/register')->assertOk()->assertDontSee('name="password_confirmation"', false);
+        $this->post('/register', ['email' => 'quick@example.test', 'password' => 'secure-password'])
+            ->assertRedirect('/portal');
+        $user = User::firstOrFail();
+        $this->assertSame('Tomato grower', $user->name);
+        $this->assertAuthenticatedAs($user);
+        $this->assertTrue(Hash::check('secure-password', $user->password));
     }
 
     public function test_login_is_rate_limited(): void

@@ -14,10 +14,11 @@ class AccountController extends Controller
     {
         $request->merge(['email' => mb_strtolower(trim((string) $request->input('email')))]);
         $data = $request->validate([
-            'name' => ['required', 'string', 'max:100'],
+            'name' => ['nullable', 'string', 'max:100'],
             'email' => ['required', 'email', 'max:254', 'unique:users,email'],
-            'password' => ['required', 'confirmed', Password::min(8), 'max:128'],
+            'password' => ['required', 'string', Password::min(8), 'max:128'],
         ]);
+        $data['name'] = trim($data['name'] ?? '') ?: 'Tomato grower';
         $user = User::create($data);
         Auth::login($user);
         $request->session()->regenerate();
